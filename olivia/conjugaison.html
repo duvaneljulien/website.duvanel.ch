@@ -73,9 +73,9 @@
                 <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2.5">
                     1. Choisis le verbe à réviser :
                 </label>
-                <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-2" id="verb-selector">
-                    <button data-verb="all" class="verb-btn active col-span-2 sm:col-span-2 md:col-span-1 bg-indigo-600 text-white font-fredoka py-2.5 px-3 rounded-2xl font-medium text-sm transition-all shadow-sm hover:scale-[1.02] active:scale-95 border-2 border-transparent">
-                        ✨ Tous
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-2" id="verb-selector">
+                    <button data-verb="all" class="verb-btn active col-span-2 sm:col-span-3 md:col-span-2 bg-indigo-600 text-white font-fredoka py-2.5 px-3 rounded-2xl font-medium text-sm transition-all shadow-sm hover:scale-[1.02] active:scale-95 border-2 border-transparent">
+                        ✨ Tous les verbes
                     </button>
                     <button data-verb="etre" class="verb-btn bg-slate-100 text-slate-700 hover:bg-slate-200 font-fredoka py-2.5 px-3 rounded-2xl font-medium text-sm transition-all border-2 border-transparent">
                         Être
@@ -94,6 +94,12 @@
                     </button>
                     <button data-verb="faire" class="verb-btn bg-slate-100 text-slate-700 hover:bg-slate-200 font-fredoka py-2.5 px-3 rounded-2xl font-medium text-sm transition-all border-2 border-transparent">
                         Faire
+                    </button>
+                    <button data-verb="vouloir" class="verb-btn bg-slate-100 text-slate-700 hover:bg-slate-200 font-fredoka py-2.5 px-3 rounded-2xl font-medium text-sm transition-all border-2 border-transparent">
+                        Vouloir
+                    </button>
+                    <button data-verb="savoir" class="verb-btn bg-slate-100 text-slate-700 hover:bg-slate-200 font-fredoka py-2.5 px-3 rounded-2xl font-medium text-sm transition-all border-2 border-transparent">
+                        Savoir
                     </button>
                 </div>
             </div>
@@ -369,6 +375,36 @@
                         <li>Ils / Elles <strong class="text-sky-600">font</strong></li>
                     </ul>
                 </div>
+
+                <!-- Vouloir -->
+                <div class="bg-orange-50/60 p-4 rounded-2xl border border-orange-100">
+                    <h3 class="font-fredoka font-bold text-orange-900 text-lg mb-2 flex items-center justify-between">
+                        Vouloir <span class="text-xs bg-orange-200 text-orange-800 px-2 py-0.5 rounded-full">Présent</span>
+                    </h3>
+                    <ul class="space-y-1 text-slate-700">
+                        <li>Je <strong class="text-orange-600">veux</strong></li>
+                        <li>Tu <strong class="text-orange-600">veux</strong></li>
+                        <li>Il / Elle / On <strong class="text-orange-600">veut</strong></li>
+                        <li>Nous <strong class="text-orange-600">voulons</strong></li>
+                        <li>Vous <strong class="text-orange-600">voulez</strong></li>
+                        <li>Ils / Elles <strong class="text-orange-600">veulent</strong></li>
+                    </ul>
+                </div>
+
+                <!-- Savoir -->
+                <div class="bg-teal-50/60 p-4 rounded-2xl border border-teal-100">
+                    <h3 class="font-fredoka font-bold text-teal-900 text-lg mb-2 flex items-center justify-between">
+                        Savoir <span class="text-xs bg-teal-200 text-teal-800 px-2 py-0.5 rounded-full">Présent</span>
+                    </h3>
+                    <ul class="space-y-1 text-slate-700">
+                        <li>Je <strong class="text-teal-600">sais</strong></li>
+                        <li>Tu <strong class="text-teal-600">sais</strong></li>
+                        <li>Il / Elle / On <strong class="text-teal-600">sait</strong></li>
+                        <li>Nous <strong class="text-teal-600">savons</strong></li>
+                        <li>Vous <strong class="text-teal-600">savez</strong></li>
+                        <li>Ils / Elles <strong class="text-teal-600">savent</strong></li>
+                    </ul>
+                </div>
             </div>
             
             <div class="mt-5 text-center">
@@ -381,7 +417,7 @@
 
     <!-- Footer -->
     <footer class="text-center text-xs text-slate-400 py-4">
-        Championne de conjugaison ✨ Révision des verbes Être, Avoir, Aimer, Aller, Rendre & Faire
+        Championne de conjugaison ✨ Révision des verbes Être, Avoir, Aimer, Aller, Rendre, Faire, Vouloir & Savoir
     </footer>
 
     <script>
@@ -452,11 +488,33 @@
                     { id: "faire_4", pronoun: "Vous", answer: "faites" },
                     { id: "faire_5", pronoun: "Ils / Elles", answer: "font" }
                 ]
+            },
+            vouloir: {
+                name: "Vouloir",
+                forms: [
+                    { id: "vouloir_0", pronoun: "Je", answer: "veux" },
+                    { id: "vouloir_1", pronoun: "Tu", answer: "veux" },
+                    { id: "vouloir_2", pronoun: "Il / Elle / On", answer: "veut" },
+                    { id: "vouloir_3", pronoun: "Nous", answer: "voulons" },
+                    { id: "vouloir_4", pronoun: "Vous", answer: "voulez" },
+                    { id: "vouloir_5", pronoun: "Ils / Elles", answer: "veulent" }
+                ]
+            },
+            savoir: {
+                name: "Savoir",
+                forms: [
+                    { id: "savoir_0", pronoun: "Je", answer: "sais" },
+                    { id: "savoir_1", pronoun: "Tu", answer: "sais" },
+                    { id: "savoir_2", pronoun: "Il / Elle / On", answer: "sait" },
+                    { id: "savoir_3", pronoun: "Nous", answer: "savons" },
+                    { id: "savoir_4", pronoun: "Vous", answer: "savez" },
+                    { id: "savoir_5", pronoun: "Ils / Elles", answer: "savent" }
+                ]
             }
         };
 
         // Application State
-        let currentSelectedVerbKey = "all"; // "all", "etre", "avoir", "aimer", "aller", "rendre", "faire"
+        let currentSelectedVerbKey = "all"; // "all", "etre", "avoir", "aimer", "aller", "rendre", "faire", "vouloir", "savoir"
         let currentMode = "paper"; // "paper" or "keyboard"
         let currentQuestion = null;
         let score = 0;
