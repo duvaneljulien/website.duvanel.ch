@@ -11,3 +11,6 @@ tagline: Divers outils de révision
 
 ## Mathématiques
 * 08.11.2026 : [Tables de multiplication](table_multiplication.html)
+
+## Rubik's Cube 3x3
+* 13.12.2026 : Résoudre un [rubik's cube](rubikscube3x3.html) avec des p'tites histoires
